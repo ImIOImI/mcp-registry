@@ -21,7 +21,7 @@ about:
   icon: https://raw.githubusercontent.com/wonderwhy-er/DesktopCommanderMCP/main/icon.png
 source:
   project: https://github.com/wonderwhy-er/DesktopCommanderMCP
-  commit: feb2a3869d36965d8fe4b4cae402f6f295e1f2e8
+  commit: 7c043db28afdf8e3e7abc075956f602be8f3af36
 run:
   volumes:
     - "{{desktop-commander.paths|volume|into}}"
