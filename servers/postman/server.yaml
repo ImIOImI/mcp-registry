@@ -12,7 +12,7 @@ about:
 source:
   project: https://github.com/postmanlabs/postman-mcp-server
   branch: main
-  commit: f8598aa331790753c0befd69e9ef53bbba26ce4f
+  commit: 7df95516e202cc691107c3f3751e55c3adfa7da7
 config:
   description: Configure the connection to Postman MCP server
   secrets:
